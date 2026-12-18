@@ -2,9 +2,15 @@
 
 [![A0 Lite Plugin](https://api.agent-zero.ai/lite/plugins/badge.svg?repo=nerkn/browse97-a0)](https://www.agent-zero.ai/p/lite/plugins/?repo=nerkn/browse97-a0)
 
-Chrome browser automation for A0 Lite — port of the pi coding-agent extension browse97. One tool, dispatch by `action`. Control Chrome via Chrome DevTools Protocol (CDP) — open tabs, snapshot pages, click/type/hover/drag with real input, fill forms, upload files, evaluate JavaScript, auto-inject per-site helper scripts.
+Chrome browser automation for [A0 Lite](https://www.agent-zero.ai/p/lite/) — port of the pi coding-agent extension [browse97](https://github.com/nerkn/browse97-no-mcp-browser). One tool, dispatch by `action`. Control Chrome via Chrome DevTools Protocol (CDP) — open tabs, snapshot pages, click/type/hover/drag with real input, fill forms, upload files, evaluate JavaScript, auto-inject per-site helper scripts.
 
 No external dependencies — pure Python standard library (own RFC6455 WebSocket client).
+
+## Why
+
+Agents should use the same browser a human uses — their own logged-in profile, the cookies, the sessions — and act on the user's behalf: `open` gives each session its own tab in the user's real Chrome, every action runs in that tab while the human keeps working around it, and `switchtab` can take over any tab already open. `click`/`type`/`drag` go through CDP input dispatch, so pages see real, `isTrusted` events — the same path as a physical mouse — which is what logged-in, React-controlled sites demand.
+
+Sites are learned once, not per session: `sites/` holds per-site helper scripts auto-injected on matching pages (form fillers, cookie-banner dismissers, Facebook/WhatsApp drivers), so an agent doesn't rediscover a common site's DOM from scratch every time.
 
 ## Why one tool
 
