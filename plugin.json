@@ -1,0 +1,12 @@
+{
+  "name": "nerkn/browse97_a0",
+  "title": "Browse97",
+  "description": "Chrome automation over CDP: one browse97 tool (open, snapshot, real click/type/drag, fill, upload, eval) with per-site helpers",
+  "version": "2.0.0",
+  "a0lite": ">=0.13",
+  "categories": [
+    "browser",
+    "computer-use",
+    "automation"
+  ]
+}

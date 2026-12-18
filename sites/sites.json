@@ -1,0 +1,7 @@
+[
+	{"file": "detect.js", "ns": "detect", "match": ["*"], "sigs": "detect()"},
+	{"file": "md.js", "ns": "md", "match": ["*"], "sigs": "md(sel?, maxChars?), root()"},
+	{"file": "form.js", "ns": "form", "match": ["*"], "sigs": "reactSelectList(), reactSelectFill(labelOrIndex, value), vueSelectList(), vueSelectFill(labelOrIndex, value), tomSelectList(), tomSelectFill(labelOrIndex, values), vueCheckboxList(), vueCheckboxCheck(labelOrIndex), vueCheckboxUncheck(labelOrIndex), cookieBanner()"},
+	{"file": "facebook.js", "ns": "fb", "match": ["facebook.com", "web.facebook.com", "m.facebook.com"], "onload": "__b97.fb.whoami()", "sigs": "whoami(), scrollFeed(n), postText(limit)"},
+	{"file": "wa.js", "ns": "wa", "match": ["whatsapp.com", "web.whatsapp.com"], "onload": "__b97.wa.whoami().then((v) => v.indexOf('\"error\"') < 0 ? v : '')", "sigs": "whoami(), listChats(opts?), searchChats(q), searchContacts(q), getContact(idOrName), getChatMessages(chatId, limit?), getContactMessages(phone, limit?), chatInfo(chatId), sendMessage(chatId, text, opts?)"}
+]
